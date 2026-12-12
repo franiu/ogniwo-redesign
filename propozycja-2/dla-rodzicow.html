@@ -14,7 +14,20 @@ header.site .w{display:flex;align-items:center;gap:10px;height:62px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px;margin-right:auto;line-height:1.15}
 .brand img{width:40px;height:40px;object-fit:contain}.brand small{display:block;font-weight:500;color:var(--mut);font-size:12px}
 .hbtn{border:0;background:var(--acc);color:#fff;font:600 14px 'Inter';padding:9px 14px;border-radius:8px;text-decoration:none}
-.hbtn.g{background:var(--bg);color:var(--ink)}
+.hbtn.g{background:var(--bg);color:var(--ink);cursor:pointer}
+.mnav{position:fixed;inset:0;z-index:100;visibility:hidden;transition:visibility .25s}
+.mnav .bd{position:absolute;inset:0;background:rgba(20,33,61,.45);opacity:0;transition:opacity .25s;border:0;width:100%}
+.mnav .dr{position:absolute;top:0;right:0;bottom:0;width:min(86vw,360px);background:#fff;overflow-y:auto;padding:0 18px 30px;transform:translateX(100%);transition:transform .25s;box-shadow:-10px 0 30px rgba(0,0,0,.15)}
+body.menu-open{overflow:hidden}body.menu-open .mnav{visibility:visible}body.menu-open .mnav .bd{opacity:1}body.menu-open .mnav .dr{transform:none}
+.mnav .top{display:flex;justify-content:space-between;align-items:center;height:62px;border-bottom:1px solid var(--line);font-weight:700}
+.mnav .x{border:0;background:var(--bg);border-radius:8px;width:38px;height:38px;font-size:18px;cursor:pointer}
+.mnav .lk a{display:flex;justify-content:space-between;padding:14px 2px;border-bottom:1px solid var(--line);font-weight:600;text-decoration:none}
+.mnav .lk a::after{content:"›";color:var(--mut)}.mnav .lk a.on{color:var(--acc)}
+.mnav h4{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:22px 0 10px}
+.mnav .grid13{grid-template-columns:repeat(4,1fr)!important}.mnav .ct{padding:8px 2px}.mnav .ct b{font-size:17px}
+.mnav .ct span{display:none}.mnav details{border-bottom:1px solid var(--line)}
+.mnav summary{padding:14px 2px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between}.mnav summary::after{content:"＋";color:var(--mut)}
+.mnav details[open] summary::after{content:"－"}.mnav details a{display:block;padding:8px 10px;text-decoration:none;font-size:15px;color:var(--mut)}
 nav.main{display:none}nav.main a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px}nav.main a.on,nav.main a:hover{background:var(--bg)}
 .pick{background:linear-gradient(180deg,#fff 0,#fff 60%,var(--bg) 100%);padding:18px 0 10px}
 .pick h1{font-size:22px;margin:0 0 2px}.pick p{margin:0 0 14px;color:var(--mut);font-size:14.5px}
@@ -70,10 +83,21 @@ article.single img{border-radius:12px;margin:14px 0;width:100%}.btn{display:inli
  .boxes{grid-template-columns:repeat(4,1fr)}footer .g{grid-template-columns:repeat(3,1fr)}
 }
 </style></head><body><div class="pv"><span><b>Propozycja 2</b> · podgląd (makieta) – nie jest to działająca strona</span><span><a href="../index.html">← przegląd propozycji</a> · <a href="struktura.html">struktura</a></span></div><header class="site"><div class="w"><a class="brand" href="index.html"><img src="https://i0.wp.com/www.ogniwopl.com/wp-content/uploads/2017/09/21624290_1636419876377688_1253610638_n.png?w=200&ssl=1" alt=""><span>Ogniwo<small>Polska szkoła sobotnia</small></span></a>
-<nav class="main"><a href="index.html" class="">Aktualności</a><a href="klasa-3.html" class="">Klasy</a><a href="dla-rodzicow.html" class="">Kalendarz</a><a href="dla-rodzicow.html" class="on">Dla rodziców</a><a href="dla-rodzicow.html#o-szkole" class="">O szkole</a></nav><a class="hbtn" href="index.html#klasy">Klasy</a><button class="hbtn g" aria-label="Menu">☰</button></div></header>
+<nav class="main"><a href="index.html" class="">Aktualności</a><a href="klasa-3.html" class="">Klasy</a><a href="dla-rodzicow.html" class="">Kalendarz</a><a href="dla-rodzicow.html" class="on">Dla rodziców</a><a href="dla-rodzicow.html#o-szkole" class="">O szkole</a></nav><a class="hbtn" href="index.html#klasy">Klasy</a><button class="hbtn g" data-menu-open aria-expanded="false" aria-controls="mnav" aria-label="Menu">☰</button></div></header>
+<div class="mnav" id="mnav" role="dialog" aria-label="Menu"><button class="bd" data-menu-close aria-label="Zamknij menu"></button><div class="dr">
+<div class="top">Menu<button class="x" data-menu-close aria-label="Zamknij">✕</button></div>
+<h4>Wybierz klasę</h4><div class="grid13"><a class="ct" href="klasa-3.html"><b>P</b><span>Przedszk.</span></a><a class="ct" href="klasa-3.html"><b>0</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>1</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>2A</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>2B</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>3</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>4A</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>4B</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>5</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>6</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>7</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>8</b><span>Klasa</span></a><a class="ct" href="klasa-3.html"><b>LO</b><span>Liceum</span></a></div>
+<h4>Strony</h4><div class="lk"><a href="index.html" class="">Aktualności</a><a href="dla-rodzicow.html">Kalendarz 2026/2027</a></div>
+<details open><summary>Dla rodziców</summary><a href="dla-rodzicow.html">📅&nbsp; Kalendarz 2026/2027</a><a href="dla-rodzicow.html">🍽️&nbsp; Lunch – menu i ceny</a><a href="dla-rodzicow.html">💳&nbsp; Opłaty za szkołę</a><a href="dla-rodzicow.html">📄&nbsp; Dokumenty do pobrania</a><a href="dla-rodzicow.html">📘&nbsp; Regulaminy</a><a href="dla-rodzicow.html">📚&nbsp; Biblioteka</a><a href="dla-rodzicow.html">🏆&nbsp; Konkursy 2026/2027</a><a href="dla-rodzicow.html">🎓&nbsp; Informacje dla klas 8–LO</a></details>
+<details><summary>O szkole</summary><a href="dla-rodzicow.html#o-szkole">Misja szkoły</a><a href="dla-rodzicow.html#o-szkole">Kadra pedagogiczna 2026/2027</a><a href="dla-rodzicow.html#o-szkole">Zarząd szkoły 2026/2029</a><a href="dla-rodzicow.html#o-szkole">Statut szkoły</a><a href="dla-rodzicow.html#o-szkole">Historia: 15-lecie i 25-lecie</a><a href="dla-rodzicow.html#o-szkole">Sponsorzy 2026/2027</a><a href="dla-rodzicow.html#o-szkole">Adres i kontakt</a></details>
+<h4>Kontakt</h4><p style="margin:0;font-size:14.5px">☎ <a href="tel:2675666208">267-566-6208</a><br>752 Big Oak Road, Morrisville, PA 19067<br>soboty, 9:30–13:00</p></div></div>
 <main class="w"><div class="sh" style="margin-top:20px"><h2 style="font-size:26px">Dla rodziców</h2></div><div class="boxes"><a class="box" href="#"><i>📅</i><b>Kalendarz 2026/2027</b></a><a class="box" href="#"><i>🍽️</i><b>Lunch – menu i ceny</b></a><a class="box" href="#"><i>💳</i><b>Opłaty za szkołę</b></a><a class="box" href="#"><i>📄</i><b>Dokumenty do pobrania</b></a><a class="box" href="#"><i>📘</i><b>Regulaminy</b></a><a class="box" href="#"><i>📚</i><b>Biblioteka</b></a><a class="box" href="#"><i>🏆</i><b>Konkursy 2026/2027</b></a><a class="box" href="#"><i>🎓</i><b>Informacje dla klas 8–LO</b></a></div>
 <section id="o-szkole"><div class="sh"><h2 style="font-size:26px">O szkole</h2></div>
 <div class="note">Szkoła, w formie organizacji non-profit, prowadzi działalność edukacyjną i wychowawczą dzieci i młodzieży. Rodzice ponad stu uczniów zaufali nam i co sobotę powierzają nam czas swoich dzieci.</div>
 <div class="boxes"><a class="box" href="#"><b>Misja szkoły</b></a><a class="box" href="#"><b>Kadra pedagogiczna 2026/2027</b></a><a class="box" href="#"><b>Zarząd szkoły 2026/2029</b></a><a class="box" href="#"><b>Statut szkoły</b></a><a class="box" href="#"><b>Historia: 15-lecie i 25-lecie</b></a><a class="box" href="#"><b>Sponsorzy 2026/2027</b></a><a class="box" href="#"><b>Adres i kontakt</b></a></div></section></main><footer><div class="w g"><div><h4>Polish Learning Center „Ogniwo”</h4>soboty, 9:30–13:00<br>752 Big Oak Road, Morrisville, PA 19067</div>
 <div><h4>Kontakt</h4>☎ <a href="tel:2675666208">267-566-6208</a><br>Korespondencja: Monika Zarzycka/OGNIWO, 274 Aspen Road, Yardley, PA 19067</div>
-<div><h4>Obserwuj nas</h4><a href="https://www.facebook.com/pages/OgniwoPl/170613322988419">Facebook</a></div></div></footer></body></html>
+<div><h4>Obserwuj nas</h4><a href="https://www.facebook.com/pages/OgniwoPl/170613322988419">Facebook</a></div></div></footer><script>(function(){var b=document.body,o=document.querySelectorAll('[data-menu-open]'),c=document.querySelectorAll('[data-menu-close]');
+function set(v){b.classList.toggle('menu-open',v);o.forEach(function(x){x.setAttribute('aria-expanded',v)});if(v){var f=document.querySelector('.mnav a');f&&f.focus()}}
+o.forEach(function(x){x.addEventListener('click',function(){set(true)})});c.forEach(function(x){x.addEventListener('click',function(){set(false)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});})();</script></body></html>
