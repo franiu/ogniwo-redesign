@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogniwo – Propozycja 2 – struktura</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%;display:block}
+a{color:inherit}.pv{background:#1b1b1b;color:#eee;font:13px/1.4 system-ui,sans-serif;padding:8px 14px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.pv a{color:#ffd54a}.pv b{color:#fff}.sr{position:absolute;left:-9999px}
+
+body{background:#fafaf7;color:#1d1d1b;font:16px/1.65 'Manrope',system-ui,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:24px 18px 60px}
+h1{font-family:'Fraunces',serif;font-size:34px;line-height:1.15;margin:18px 0 6px}
+h2{font-family:'Fraunces',serif;font-size:24px;margin:38px 0 10px;padding-top:14px;border-top:1px solid #e5e1d8}
+h3{font-size:17px;margin:22px 0 6px}
+.lead{font-size:18px;color:#55524b}
+code{background:#f0ede6;padding:1px 6px;border-radius:5px;font-size:14px}
+.tree{background:#fff;border:1px solid #e5e1d8;border-radius:12px;padding:14px 18px;font:14px/1.7 ui-monospace,Menlo,monospace;white-space:pre;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0;background:#fff}
+th,td{border:1px solid #e5e1d8;padding:9px 10px;text-align:left;vertical-align:top}th{background:#f3f0e9}
+.tw{overflow-x:auto}
+.cards{display:grid;gap:16px;margin:16px 0}.pc{background:#fff;border:1px solid #e5e1d8;border-radius:16px;padding:18px}
+.pc h3{font-family:'Fraunces',serif;font-size:22px;margin:0 0 6px}
+.links a{display:inline-block;margin:6px 8px 0 0;padding:8px 14px;border-radius:999px;border:1px solid #1d1d1b;text-decoration:none;font-weight:600;font-size:14px}
+.links a.p{background:#1d1d1b;color:#fff}
+.phones{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 14px}
+.phone{flex:none;width:300px;height:600px;border:10px solid #1d1d1b;border-radius:34px;overflow:hidden;background:#fff}
+.phone iframe{width:390px;height:780px;border:0;transform:scale(.7436);transform-origin:0 0}
+.cap{font-size:13px;color:#6b675f;text-align:center;margin-top:6px}
+.note{background:#fff6dc;border-radius:10px;padding:12px 14px;font-size:15px}
+ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
+@media(min-width:900px){.cards{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="w"><p style="font-size:14px"><a href="../index.html">← przegląd propozycji</a></p><h1>Propozycja 2: „Portal rodzica”</h1>
+<p class="lead">Darmowy motyw <b>Kadence</b> z wtyczką <b>Kadence Blocks</b>. Wybór klasy jest pierwszą rzeczą na stronie głównej, a strona klasy ma zakładki: lekcje, materiały, ogłoszenia.</p>
+<div class="links"><a class="p" href="index.html">Podgląd strony głównej</a><a href="klasa-3.html">Klasa 3</a><a href="dla-rodzicow.html">Dla rodziców</a><a href="wpis.html">Wpis</a></div>
+<div class="phones"><div><div class="phone"><iframe src="index.html" title="Strona główna" loading="lazy"></iframe></div><div class="cap"><a href="index.html">Strona główna</a></div></div><div><div class="phone"><iframe src="klasa-3.html" title="Strona klasy" loading="lazy"></iframe></div><div class="cap"><a href="klasa-3.html">Strona klasy</a></div></div><div><div class="phone"><iframe src="dla-rodzicow.html" title="Dla rodziców" loading="lazy"></iframe></div><div class="cap"><a href="dla-rodzicow.html">Dla rodziców</a></div></div><div><div class="phone"><iframe src="wpis.html" title="Wpis" loading="lazy"></iframe></div><div class="cap"><a href="wpis.html">Wpis</a></div></div></div>
+
+<h2>Mapa strony</h2>
+<div class="tree">Strona główna
+├── [Wybierz klasę] – siatka 13 przycisków
+├── W tym tygodniu – 3–5 najważniejszych spraw
+├── Aktualności z filtrami: Ogłoszenia · Wydarzenia · Konkursy · Biblioteka
+│
+├── Klasy  (każda klasa = strona z zakładkami)
+│   ├── Przedszkole
+│   ├── Klasa 0
+│   ├── Klasa 1
+│   ├── Klasa 2A
+│   ├── Klasa 2B
+│   ├── Klasa 3
+│   ├── Klasa 4A
+│   ├── Klasa 4B
+│   ├── Klasa 5
+│   ├── Klasa 6
+│   ├── Klasa 7
+│   ├── Klasa 8
+│   └── LO 3
+├── Kalendarz 2026/2027
+├── Dla rodziców
+│   ├── Lunch · Opłaty · Dokumenty · Regulaminy
+│   ├── Biblioteka · Konkursy
+│   └── Informacje dla klas 8–LO
+└── O szkole
+    ├── Misja · Kadra · Zarząd · Statut
+    ├── Historia (15-lecie, 25-lecie) · Sponsorzy
+    └── Adres i kontakt</div>
+
+<h2>Menu</h2>
+<p><b>Na komputerze:</b> Aktualności · Klasy · Kalendarz · Dla rodziców · O szkole.</p>
+<p><b>Na telefonie:</b> logo, czerwony przycisk <b>„Klasy”</b> (zawsze widoczny w przyklejonym nagłówku) i „☰”, który otwiera panel boczny z resztą menu.</p>
+
+<h2>Strona główna – kolejność sekcji</h2>
+<ol><li><b>Wybierz klasę</b> – siatka 4×4 dużych przycisków (na komputerze jeden rząd).</li>
+<li><b>W tym tygodniu</b> – krótka lista spraw na najbliższą sobotę (administrator aktualizuje ją raz w tygodniu).</li>
+<li><b>Aktualności</b> z filtrami kategorii – karty ze zdjęciem.</li>
+<li>Dla rodziców – 4 kafelki: kalendarz, lunch, opłaty, dokumenty.</li>
+<li>Stopka: adres, telefon, Facebook.</li></ol>
+
+<h2>Strona klasy</h2>
+<ul><li>Nagłówek: nazwa klasy, wychowawca, szybkie przełączanie na inną klasę (przewijany pasek).</li>
+<li>Zakładki przyklejone pod nagłówkiem: <b>Lekcje i zadania</b> · <b>Materiały</b> · <b>Ogłoszenia</b>.</li>
+<li>Lekcje jako rozwijane pozycje: najnowsza otwarta, z ramką „Zadanie domowe”.</li>
+<li>Materiały: podręczniki, lektury, pliki PDF – stała treść, którą wychowawca aktualizuje raz w semestrze.</li></ul>
+
+<h2>Jak to zrobić w WordPressie</h2>
+<div class="tw"><table><tr><th>Element</th><th>Rozwiązanie</th></tr>
+<tr><td>Motyw</td><td>Kadence (darmowy). Konstruktor nagłówka pozwala osobno ustawić nagłówek na telefon (przycisk „Klasy” + menu w panelu bocznym).</td></tr>
+<tr><td>Klasy</td><td>Strona dla każdej klasy (szablon skopiowany 13 razy) + kategoria wpisów dla lekcji. Na stronie klasy blok „Zakładki” (Kadence Blocks), w pierwszej zakładce „Pętla zapytania” z kategorii klasy.</td></tr>
+<tr><td>Siatka klas</td><td>Blok „Przyciski” Kadence Blocks albo „Pole informacyjne” w układzie siatki.</td></tr>
+<tr><td>Filtry aktualności</td><td>Linki do archiwów kategorii (darmowe). Filtrowanie bez przeładowania strony wymaga płatnej wersji Kadence Blocks Pro – niekonieczne.</td></tr>
+<tr><td>W tym tygodniu</td><td>Blok wielokrotnego użytku (wzorzec zsynchronizowany) edytowany przez administratora.</td></tr>
+<tr><td>Wtyczki</td><td>Kadence Blocks. Ewentualnie: Redirection, formularz kontaktowy.</td></tr></table></div>
+
+<h2>Zalety i ryzyka</h2>
+<ul><li><b>+</b> Wybór klasy od razu na górze strony głównej – najmniej dotknięć.</li>
+<li><b>+</b> Bogatszy wygląd: karty, zakładki, ikony – wszystko bez programowania.</li>
+<li><b>–</b> Jeden motyw i jedna wtyczka od zewnętrznej firmy do aktualizowania.</li>
+<li><b>–</b> „W tym tygodniu” wymaga cotygodniowej aktualizacji, inaczej szybko się zestarzeje.</li></ul></div></body></html>

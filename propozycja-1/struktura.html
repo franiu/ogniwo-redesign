@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogniwo – Propozycja 1 – struktura</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%;display:block}
+a{color:inherit}.pv{background:#1b1b1b;color:#eee;font:13px/1.4 system-ui,sans-serif;padding:8px 14px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.pv a{color:#ffd54a}.pv b{color:#fff}.sr{position:absolute;left:-9999px}
+
+body{background:#fafaf7;color:#1d1d1b;font:16px/1.65 'Manrope',system-ui,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:24px 18px 60px}
+h1{font-family:'Fraunces',serif;font-size:34px;line-height:1.15;margin:18px 0 6px}
+h2{font-family:'Fraunces',serif;font-size:24px;margin:38px 0 10px;padding-top:14px;border-top:1px solid #e5e1d8}
+h3{font-size:17px;margin:22px 0 6px}
+.lead{font-size:18px;color:#55524b}
+code{background:#f0ede6;padding:1px 6px;border-radius:5px;font-size:14px}
+.tree{background:#fff;border:1px solid #e5e1d8;border-radius:12px;padding:14px 18px;font:14px/1.7 ui-monospace,Menlo,monospace;white-space:pre;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0;background:#fff}
+th,td{border:1px solid #e5e1d8;padding:9px 10px;text-align:left;vertical-align:top}th{background:#f3f0e9}
+.tw{overflow-x:auto}
+.cards{display:grid;gap:16px;margin:16px 0}.pc{background:#fff;border:1px solid #e5e1d8;border-radius:16px;padding:18px}
+.pc h3{font-family:'Fraunces',serif;font-size:22px;margin:0 0 6px}
+.links a{display:inline-block;margin:6px 8px 0 0;padding:8px 14px;border-radius:999px;border:1px solid #1d1d1b;text-decoration:none;font-weight:600;font-size:14px}
+.links a.p{background:#1d1d1b;color:#fff}
+.phones{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 14px}
+.phone{flex:none;width:300px;height:600px;border:10px solid #1d1d1b;border-radius:34px;overflow:hidden;background:#fff}
+.phone iframe{width:390px;height:780px;border:0;transform:scale(.7436);transform-origin:0 0}
+.cap{font-size:13px;color:#6b675f;text-align:center;margin-top:6px}
+.note{background:#fff6dc;border-radius:10px;padding:12px 14px;font-size:15px}
+ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
+@media(min-width:900px){.cards{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="w"><p style="font-size:14px"><a href="../index.html">← przegląd propozycji</a></p><h1>Propozycja 1: „Tablica ogłoszeń”</h1>
+<p class="lead">Motyw blokowy <b>Twenty Twenty-Five</b> (domyślny motyw WordPressa), bez dodatkowych wtyczek do wyglądu. Strona główna to po prostu najnowsze wpisy, a pasek klas jest zawsze pod ręką u góry ekranu.</p>
+<div class="links"><a class="p" href="index.html">Podgląd strony głównej</a><a href="klasa-3.html">Klasa 3</a><a href="dla-rodzicow.html">Dla rodziców</a><a href="wpis.html">Wpis</a></div>
+<div class="phones"><div><div class="phone"><iframe src="index.html" title="Strona główna" loading="lazy"></iframe></div><div class="cap"><a href="index.html">Strona główna</a></div></div><div><div class="phone"><iframe src="klasa-3.html" title="Strona klasy" loading="lazy"></iframe></div><div class="cap"><a href="klasa-3.html">Strona klasy</a></div></div><div><div class="phone"><iframe src="dla-rodzicow.html" title="Dla rodziców" loading="lazy"></iframe></div><div class="cap"><a href="dla-rodzicow.html">Dla rodziców</a></div></div><div><div class="phone"><iframe src="wpis.html" title="Wpis" loading="lazy"></iframe></div><div class="cap"><a href="wpis.html">Wpis</a></div></div></div>
+
+<h2>Mapa strony</h2>
+<div class="tree">Strona główna = Aktualności (najnowsze wpisy)
+├── Klasy  (każda klasa = kategoria wpisów)
+│   ├── Przedszkole
+│   ├── Klasa 0
+│   ├── Klasa 1
+│   ├── Klasa 2A
+│   ├── Klasa 2B
+│   ├── Klasa 3
+│   ├── Klasa 4A
+│   ├── Klasa 4B
+│   ├── Klasa 5
+│   ├── Klasa 6
+│   ├── Klasa 7
+│   ├── Klasa 8
+│   └── LO 3
+├── Dla rodziców
+│   ├── Kalendarz 2026/2027
+│   ├── Lunch – menu i ceny
+│   ├── Opłaty za szkołę
+│   ├── Dokumenty do pobrania
+│   ├── Regulaminy
+│   ├── Biblioteka
+│   ├── Konkursy 2026/2027
+│   └── Informacje dla klas 8–LO (studia w Polsce, stypendia, egzaminy)
+└── O szkole
+    ├── Misja szkoły
+    ├── Kadra pedagogiczna · Zarząd szkoły
+    ├── Statut szkoły
+    ├── Historia (15-lecie, 25-lecie)
+    ├── Sponsorzy
+    └── Adres i kontakt</div>
+
+<h2>Menu</h2>
+<p><b>Główne menu (4 pozycje):</b> Aktualności · Klasy · Dla rodziców · O szkole. Na telefonie chowa się pod przyciskiem „☰ Menu”.</p>
+<p><b>Pasek klas:</b> pod nagłówkiem, przyklejony do góry ekranu podczas przewijania. Przyciski P, 0, 1, 2A … 8, LO przewija się palcem w bok. Do każdej klasy jest jedno dotknięcie z każdej strony serwisu.</p>
+
+<h2>Strona główna – kolejność sekcji</h2>
+<ol><li>Krótkie powitanie i godziny zajęć (jedna linijka).</li>
+<li><b>Przypięte</b> – 1–3 najważniejsze sprawy (wpisy oznaczone w WordPressie jako „przyklejone”). Znikają, gdy administrator je odepnie.</li>
+<li><b>Aktualności</b> – lista najnowszych wpisów: tytuł, data, kategoria, 2 linijki tekstu i miniatura.</li>
+<li>Na skróty: kalendarz, lunch, opłaty, dokumenty.</li>
+<li>Stopka: adres, telefon, Facebook.</li></ol>
+<p>Misja szkoły, historia i statut przechodzą do „O szkole” – rodzic czyta je raz, więc nie zajmują strony głównej.</p>
+
+<h2>Strona klasy</h2>
+<ul><li>Nagłówek: nazwa klasy, rok szkolny, wychowawca.</li>
+<li><b>Ostatnia lekcja</b> na górze, rozwinięta: temat, ramka „Zadanie domowe”, „Dla chętnych”, lunch.</li>
+<li>Wcześniejsze lekcje zwinięte (rozwijane dotknięciem).</li>
+<li>Stały adres, np. <code>/klasa/klasa-3/</code>, ten sam co roku – można go dodać do ekranu telefonu.</li></ul>
+
+<h2>Jak to zrobić w WordPressie</h2>
+<div class="tw"><table><tr><th>Element</th><th>Rozwiązanie</th></tr>
+<tr><td>Motyw</td><td>Twenty Twenty-Five + własna paleta kolorów i czcionki w edytorze witryny (Wygląd → Edytor → Style).</td></tr>
+<tr><td>Klasy</td><td>13 kategorii (Klasa 3 itd.). Nauczyciel dodaje wpis „Lekcja 12” w kategorii swojej klasy. Szablon archiwum kategorii pokazuje wpisy od najnowszego.</td></tr>
+<tr><td>Ramka „Zadanie domowe”</td><td>Gotowy wzorzec bloków (pattern), który nauczyciel wstawia jednym kliknięciem.</td></tr>
+<tr><td>Pasek klas</td><td>Blok „Grupa” z pozycją „przyklejona” + blok „Przyciski” + kilka linijek własnego CSS (przewijanie w bok).</td></tr>
+<tr><td>Przypięte</td><td>Wbudowana funkcja „Przyklej na górze strony” + blok „Pętla zapytania”.</td></tr>
+<tr><td>Uprawnienia</td><td>Nauczyciele jako „Autorzy”: piszą tylko swoje wpisy, nie zmieniają wyglądu.</td></tr>
+<tr><td>Wtyczki</td><td>Do wyglądu żadne. Ewentualnie: Redirection (stare adresy klas), formularz kontaktowy.</td></tr></table></div>
+
+<h2>Zalety i ryzyka</h2>
+<ul><li><b>+</b> Najmniej do utrzymania: motyw od twórców WordPressa, brak wtyczek do wyglądu.</li>
+<li><b>+</b> Najszybsza na telefonie.</li>
+<li><b>–</b> Wygląd prostszy, „redakcyjny”. Mniej gotowych ozdobników (zakładki, ikony).</li>
+<li><b>–</b> Przewijany pasek klas wymaga kilku linijek własnego CSS.</li></ul></div></body></html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogniwo – Propozycja 2 – Dla rodziców</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%;display:block}
+a{color:inherit}.pv{background:#1b1b1b;color:#eee;font:13px/1.4 system-ui,sans-serif;padding:8px 14px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.pv a{color:#ffd54a}.pv b{color:#fff}.sr{position:absolute;left:-9999px}
+
+:root{--ink:#14213d;--mut:#5d6b82;--line:#e4e8f0;--bg:#f4f6fa;--acc:#c8102e;--acc-l:#fde8eb;--blue:#2449a8}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 'Inter',system-ui,sans-serif}
+h1,h2,h3{line-height:1.2;letter-spacing:-.015em}
+.w{max-width:1140px;margin:0 auto;padding:0 16px}
+header.site{background:#fff;box-shadow:0 1px 0 var(--line);position:sticky;top:0;z-index:20}
+header.site .w{display:flex;align-items:center;gap:10px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px;margin-right:auto;line-height:1.15}
+.brand img{width:40px;height:40px;object-fit:contain}.brand small{display:block;font-weight:500;color:var(--mut);font-size:12px}
+.hbtn{border:0;background:var(--acc);color:#fff;font:600 14px 'Inter';padding:9px 14px;border-radius:8px;text-decoration:none}
+.hbtn.g{background:var(--bg);color:var(--ink)}
+nav.main{display:none}nav.main a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px}nav.main a.on,nav.main a:hover{background:var(--bg)}
+.pick{background:linear-gradient(180deg,#fff 0,#fff 60%,var(--bg) 100%);padding:18px 0 10px}
+.pick h1{font-size:22px;margin:0 0 2px}.pick p{margin:0 0 14px;color:var(--mut);font-size:14.5px}
+.grid13{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ct{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 4px;text-align:center;text-decoration:none;box-shadow:0 1px 2px rgba(20,33,61,.04)}
+.ct b{display:block;font-size:20px;color:var(--blue)}.ct span{font-size:11.5px;color:var(--mut)}
+.ct:hover,.ct.on{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue) inset}
+.week{background:var(--ink);color:#fff;border-radius:16px;padding:18px;margin:18px 0}
+.week h2{font-size:17px;margin:0 0 10px;display:flex;justify-content:space-between}.week h2 span{font-weight:500;font-size:13px;color:#aab6d3}
+.week a{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.12);text-decoration:none}
+.week a i{font-style:normal;width:34px;height:34px;flex:none;border-radius:8px;background:rgba(255,255,255,.1);display:grid;place-items:center}
+.week small{display:block;color:#aab6d3}
+.sh{display:flex;justify-content:space-between;align-items:center;margin:26px 0 10px}.sh h2{font-size:20px;margin:0}.sh a{font-size:14px;font-weight:600;color:var(--blue);text-decoration:none}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}
+.filters a{flex:none;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:600;text-decoration:none}
+.filters a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cards{display:grid;gap:14px;margin-top:12px}
+.card{background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;box-shadow:0 1px 3px rgba(20,33,61,.08);display:grid;grid-template-columns:110px 1fr}
+.card img{width:110px;height:100%;min-height:110px;object-fit:cover;background:#e8ecf3}
+.card .c{padding:12px 14px}.card h3{font-size:16px;margin:4px 0}.card p{margin:0;font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--acc-l);color:var(--acc);margin-right:6px}
+.meta{font-size:12.5px;color:var(--mut)}
+.more{display:block;text-align:center;margin:18px 0;padding:12px;border-radius:10px;background:#fff;border:1px solid var(--line);font-weight:600;text-decoration:none}
+.boxes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.box{background:#fff;border-radius:14px;padding:16px;text-decoration:none;box-shadow:0 1px 3px rgba(20,33,61,.06)}
+.box i{font-style:normal;font-size:22px;display:block;margin-bottom:6px}.box b{font-size:14.5px}.box span{display:block;font-size:12.5px;color:var(--mut)}
+footer{background:var(--ink);color:#c3cbe0;margin-top:40px;padding:30px 0;font-size:14.5px}footer .g{display:grid;gap:18px}footer h4{color:#fff;margin:0 0 4px}footer a{color:#fff}
+/* class page */
+.chero{background:#fff;padding:18px 0 0;border-bottom:1px solid var(--line)}
+.crumbs{font-size:13px;color:var(--mut)}.crumbs a{text-decoration:none;color:var(--blue)}
+.chero h1{font-size:28px;margin:4px 0}.teacher{display:flex;gap:10px;align-items:center;margin:8px 0 14px;font-size:14.5px}
+.teacher .av{width:38px;height:38px;border-radius:50%;background:var(--acc-l);color:var(--acc);display:grid;place-items:center;font-weight:700}
+.switch{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}.switch::-webkit-scrollbar{display:none}
+.switch a{flex:none;font-size:13px;font-weight:700;padding:6px 11px;border-radius:8px;background:var(--bg);text-decoration:none}.switch a.on{background:var(--blue);color:#fff}
+.tabs{display:flex;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:62px;z-index:5}
+.tabs button{flex:1;border:0;background:none;padding:13px 6px;font:600 14px 'Inter';color:var(--mut);border-bottom:3px solid transparent;cursor:pointer}
+.tabs button.on{color:var(--ink);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+.acc{background:#fff;border-radius:14px;margin:12px 0;box-shadow:0 1px 3px rgba(20,33,61,.07);overflow:hidden}
+.acc summary{list-style:none;padding:14px 16px;cursor:pointer;display:flex;justify-content:space-between;font-weight:700}
+.acc summary small{font-weight:500;color:var(--mut)}.acc summary::after{content:"⌄";color:var(--mut)}
+.acc .in{padding:0 16px 16px}
+.hw{background:#eef3ff;border-radius:10px;padding:12px;margin:10px 0}.hw b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue)}
+.kv{display:flex;gap:8px;font-size:14.5px;margin-top:6px}.kv b{min-width:90px}
+.note{background:#fff;border-radius:14px;padding:16px;margin:12px 0;font-size:15px}
+article.single{background:#fff;border-radius:16px;padding:20px;margin-top:16px}article.single h1{font-size:26px;margin:8px 0}
+article.single img{border-radius:12px;margin:14px 0;width:100%}.btn{display:inline-block;background:var(--acc);color:#fff;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none}
+@media(min-width:900px){
+ nav.main{display:flex;gap:2px;margin-right:10px}.hbtn.g{display:none}
+ .pick h1{font-size:28px}.grid13{grid-template-columns:repeat(13,1fr)}
+ .layout{display:grid;grid-template-columns:1fr 340px;gap:32px;align-items:start}
+ .cards{grid-template-columns:1fr 1fr}.card{grid-template-columns:1fr}.card img{width:100%;height:180px}
+ .boxes{grid-template-columns:repeat(4,1fr)}footer .g{grid-template-columns:repeat(3,1fr)}
+}
+</style></head><body><div class="pv"><span><b>Propozycja 2</b> · podgląd (makieta) – nie jest to działająca strona</span><span><a href="../index.html">← przegląd propozycji</a> · <a href="struktura.html">struktura</a></span></div><header class="site"><div class="w"><a class="brand" href="index.html"><img src="https://i0.wp.com/www.ogniwopl.com/wp-content/uploads/2017/09/21624290_1636419876377688_1253610638_n.png?w=200&ssl=1" alt=""><span>Ogniwo<small>Polska szkoła sobotnia</small></span></a>
+<nav class="main"><a href="index.html" class="">Aktualności</a><a href="klasa-3.html" class="">Klasy</a><a href="dla-rodzicow.html" class="">Kalendarz</a><a href="dla-rodzicow.html" class="on">Dla rodziców</a><a href="dla-rodzicow.html#o-szkole" class="">O szkole</a></nav><a class="hbtn" href="index.html#klasy">Klasy</a><button class="hbtn g" aria-label="Menu">☰</button></div></header>
+<main class="w"><div class="sh" style="margin-top:20px"><h2 style="font-size:26px">Dla rodziców</h2></div><div class="boxes"><a class="box" href="#"><i>📅</i><b>Kalendarz 2026/2027</b></a><a class="box" href="#"><i>🍽️</i><b>Lunch – menu i ceny</b></a><a class="box" href="#"><i>💳</i><b>Opłaty za szkołę</b></a><a class="box" href="#"><i>📄</i><b>Dokumenty do pobrania</b></a><a class="box" href="#"><i>📘</i><b>Regulaminy</b></a><a class="box" href="#"><i>📚</i><b>Biblioteka</b></a><a class="box" href="#"><i>🏆</i><b>Konkursy 2026/2027</b></a><a class="box" href="#"><i>🎓</i><b>Informacje dla klas 8–LO</b></a></div>
+<section id="o-szkole"><div class="sh"><h2 style="font-size:26px">O szkole</h2></div>
+<div class="note">Szkoła, w formie organizacji non-profit, prowadzi działalność edukacyjną i wychowawczą dzieci i młodzieży. Rodzice ponad stu uczniów zaufali nam i co sobotę powierzają nam czas swoich dzieci.</div>
+<div class="boxes"><a class="box" href="#"><b>Misja szkoły</b></a><a class="box" href="#"><b>Kadra pedagogiczna 2026/2027</b></a><a class="box" href="#"><b>Zarząd szkoły 2026/2029</b></a><a class="box" href="#"><b>Statut szkoły</b></a><a class="box" href="#"><b>Historia: 15-lecie i 25-lecie</b></a><a class="box" href="#"><b>Sponsorzy 2026/2027</b></a><a class="box" href="#"><b>Adres i kontakt</b></a></div></section></main><footer><div class="w g"><div><h4>Polish Learning Center „Ogniwo”</h4>soboty, 9:30–13:00<br>752 Big Oak Road, Morrisville, PA 19067</div>
+<div><h4>Kontakt</h4>☎ <a href="tel:2675666208">267-566-6208</a><br>Korespondencja: Monika Zarzycka/OGNIWO, 274 Aspen Road, Yardley, PA 19067</div>
+<div><h4>Obserwuj nas</h4><a href="https://www.facebook.com/pages/OgniwoPl/170613322988419">Facebook</a></div></div></footer></body></html>

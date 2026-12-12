@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogniwo – propozycje nowej strony</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%;display:block}
+a{color:inherit}.pv{background:#1b1b1b;color:#eee;font:13px/1.4 system-ui,sans-serif;padding:8px 14px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.pv a{color:#ffd54a}.pv b{color:#fff}.sr{position:absolute;left:-9999px}
+
+body{background:#fafaf7;color:#1d1d1b;font:16px/1.65 'Manrope',system-ui,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:24px 18px 60px}
+h1{font-family:'Fraunces',serif;font-size:34px;line-height:1.15;margin:18px 0 6px}
+h2{font-family:'Fraunces',serif;font-size:24px;margin:38px 0 10px;padding-top:14px;border-top:1px solid #e5e1d8}
+h3{font-size:17px;margin:22px 0 6px}
+.lead{font-size:18px;color:#55524b}
+code{background:#f0ede6;padding:1px 6px;border-radius:5px;font-size:14px}
+.tree{background:#fff;border:1px solid #e5e1d8;border-radius:12px;padding:14px 18px;font:14px/1.7 ui-monospace,Menlo,monospace;white-space:pre;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0;background:#fff}
+th,td{border:1px solid #e5e1d8;padding:9px 10px;text-align:left;vertical-align:top}th{background:#f3f0e9}
+.tw{overflow-x:auto}
+.cards{display:grid;gap:16px;margin:16px 0}.pc{background:#fff;border:1px solid #e5e1d8;border-radius:16px;padding:18px}
+.pc h3{font-family:'Fraunces',serif;font-size:22px;margin:0 0 6px}
+.links a{display:inline-block;margin:6px 8px 0 0;padding:8px 14px;border-radius:999px;border:1px solid #1d1d1b;text-decoration:none;font-weight:600;font-size:14px}
+.links a.p{background:#1d1d1b;color:#fff}
+.phones{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 14px}
+.phone{flex:none;width:300px;height:600px;border:10px solid #1d1d1b;border-radius:34px;overflow:hidden;background:#fff}
+.phone iframe{width:390px;height:780px;border:0;transform:scale(.7436);transform-origin:0 0}
+.cap{font-size:13px;color:#6b675f;text-align:center;margin-top:6px}
+.note{background:#fff6dc;border-radius:10px;padding:12px 14px;font-size:15px}
+ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
+@media(min-width:900px){.cards{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="w"><h1>Nowa strona szkoły „Ogniwo” – propozycje</h1>
+<p class="lead">Dwie propozycje struktury i wyglądu nowej strony <a href="https://www.ogniwopl.com/">ogniwopl.com</a>. Obie da się zrobić gotowymi narzędziami WordPressa, bez programowania. Podglądy używają prawdziwych treści z obecnej strony.</p>
+<p class="note">To makiety: linki i przyciski pokazują układ, ale nie wszystkie działają. Najlepiej oglądać je <b>na telefonie</b>.</p>
+
+<h2>Założenia</h2>
+<ul class="ok"><li>Lekki, ale bardziej profesjonalny wygląd niż obecnie.</li>
+<li>Uproszczona nawigacja: 4–5 pozycji menu zamiast 9 z ponad 30 podstronami.</li>
+<li>Strona główna pokazuje <b>aktualności</b>, a nie informacje, które rodzic czyta raz (misja, historia).</li>
+<li>Do strony swojej klasy rodzic dociera jednym dotknięciem.</li>
+<li>Projekt najpierw na telefon – większość rodziców odwiedza stronę z telefonu.</li>
+<li>Tylko to, co da się zrobić motywem WordPressa i popularnymi, darmowymi wtyczkami.</li></ul>
+
+<h2>Propozycje</h2>
+<div class="cards">
+<div class="pc"><h3>1. „Tablica ogłoszeń”</h3><p>Motyw <b>Twenty Twenty-Five</b>. Strona główna to lista najnowszych wpisów, a <b>przyklejony pasek klas</b> u góry każdej strony prowadzi do klasy jednym dotknięciem. Spokojny, „redakcyjny” wygląd.</p>
+<div class="links"><a class="p" href="propozycja-1/index.html">Podgląd</a><a href="propozycja-1/struktura.html">Struktura</a></div></div>
+<div class="pc"><h3>2. „Portal rodzica”</h3><p>Motyw <b>Kadence</b> + Kadence Blocks. Na górze strony głównej <b>siatka „Wybierz klasę”</b>, potem aktualności z filtrami i ramka „W tym tygodniu”. Strona klasy z zakładkami.</p>
+<div class="links"><a class="p" href="propozycja-2/index.html">Podgląd</a><a href="propozycja-2/struktura.html">Struktura</a></div></div></div>
+
+<h3>Propozycja 1 na telefonie</h3><div class="phones"><div><div class="phone"><iframe src="propozycja-1/index.html" title="Strona główna" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-1/index.html">Strona główna</a></div></div><div><div class="phone"><iframe src="propozycja-1/klasa-3.html" title="Strona klasy" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-1/klasa-3.html">Strona klasy</a></div></div><div><div class="phone"><iframe src="propozycja-1/dla-rodzicow.html" title="Dla rodziców" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-1/dla-rodzicow.html">Dla rodziców</a></div></div><div><div class="phone"><iframe src="propozycja-1/wpis.html" title="Wpis" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-1/wpis.html">Wpis</a></div></div></div>
+<h3>Propozycja 2 na telefonie</h3><div class="phones"><div><div class="phone"><iframe src="propozycja-2/index.html" title="Strona główna" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-2/index.html">Strona główna</a></div></div><div><div class="phone"><iframe src="propozycja-2/klasa-3.html" title="Strona klasy" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-2/klasa-3.html">Strona klasy</a></div></div><div><div class="phone"><iframe src="propozycja-2/dla-rodzicow.html" title="Dla rodziców" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-2/dla-rodzicow.html">Dla rodziców</a></div></div><div><div class="phone"><iframe src="propozycja-2/wpis.html" title="Wpis" loading="lazy"></iframe></div><div class="cap"><a href="propozycja-2/wpis.html">Wpis</a></div></div></div>
+
+<h2>Porównanie</h2>
+<div class="tw"><table><tr><th></th><th>1. Tablica ogłoszeń</th><th>2. Portal rodzica</th></tr>
+<tr><td>Motyw</td><td>Twenty Twenty-Five (od WordPressa)</td><td>Kadence (darmowy)</td></tr>
+<tr><td>Dodatkowe wtyczki do wyglądu</td><td>brak</td><td>Kadence Blocks (darmowa)</td></tr>
+<tr><td>Menu główne</td><td>4 pozycje</td><td>5 pozycji + przycisk „Klasy”</td></tr>
+<tr><td>Droga do klasy</td><td>pasek klas na każdej stronie (1 dotknięcie)</td><td>siatka na stronie głównej lub przycisk „Klasy” (1–2 dotknięcia)</td></tr>
+<tr><td>Strona klasy</td><td>lista lekcji, najnowsza na górze</td><td>zakładki: lekcje, materiały, ogłoszenia</td></tr>
+<tr><td>Praca co tydzień</td><td>nauczyciel dodaje wpis „Lekcja N”</td><td>to samo + administrator aktualizuje „W tym tygodniu”</td></tr>
+<tr><td>Wygląd</td><td>spokojny, typograficzny</td><td>nowoczesny, karty i ikony</td></tr>
+<tr><td>Utrzymanie</td><td>najprostsze</td><td>proste</td></tr></table></div>
+
+<h2>Wspólne zasady (niezależnie od wyboru)</h2>
+<ul><li><b>Każda klasa ma stały adres</b>, np. <code>/klasa/klasa-3/</code>. Dziś co roku powstają nowe strony (<code>/klasa-3-9/</code>, <code>/klasa-4-8/</code>), więc zakładki rodziców przestają działać.</li>
+<li><b>Lekcje jako osobne wpisy</b> zamiast jednej, coraz dłuższej strony klasy. Najnowsza lekcja jest zawsze na górze, a starsze można przeszukać.</li>
+<li><b>Każdy wpis ma tytuł i 1–2 zdania tekstu.</b> Obecnie część ogłoszeń to sam plakat bez tytułu – na telefonie trudno go przeczytać, a wyszukiwarka i tłumacz go nie widzą.</li>
+<li><b>Zdjęcia wgrywamy do WordPressa.</b> Niektóre wpisy (np. „Ślubowanie Pierwszoklasistów”) pokazują zdjęcia ze skrzynki Gmail, których odwiedzający nie widzą.</li>
+<li><b>Kalendarz i lunch także jako tekst</b>, a nie tylko obrazek – żeby dało się je czytać na telefonie.</li>
+<li>Kategorie aktualności: Ogłoszenia, Wydarzenia, Konkursy, Biblioteka, plus kategorie klas.</li></ul>
+
+<h2>Jak przekazać uwagi</h2>
+<p>Wybierz propozycję (lub elementy z obu – można je łączyć, np. pasek klas z propozycji 1 i stronę klasy z zakładkami z propozycji 2). Uwagi najlepiej zgłaszać jako „Issues” w tym repozytorium na GitHubie albo bezpośrednio do osoby koordynującej.</p>
+<p style="font-size:13px;color:#6b675f;margin-top:40px">Treści i zdjęcia pochodzą z publicznej strony https://www.ogniwopl.com/. Motywy „Twenty Twenty-Five” i „Kadence” to wzorce układu; podglądy nie używają ich plików.</p></div></body></html>
