@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogniwo – Propozycja 3 – struktura</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%;display:block}
+a{color:inherit}.pv{background:#1b1b1b;color:#eee;font:13px/1.4 system-ui,sans-serif;padding:8px 14px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.pv a{color:#ffd54a}.pv b{color:#fff}.sr{position:absolute;left:-9999px}
+
+body{background:#fafaf7;color:#1d1d1b;font:16px/1.65 'Manrope',system-ui,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:24px 18px 60px}
+h1{font-family:'Fraunces',serif;font-size:34px;line-height:1.15;margin:18px 0 6px}
+h2{font-family:'Fraunces',serif;font-size:24px;margin:38px 0 10px;padding-top:14px;border-top:1px solid #e5e1d8}
+h3{font-size:17px;margin:22px 0 6px}
+.lead{font-size:18px;color:#55524b}
+code{background:#f0ede6;padding:1px 6px;border-radius:5px;font-size:14px}
+.tree{background:#fff;border:1px solid #e5e1d8;border-radius:12px;padding:14px 18px;font:14px/1.7 ui-monospace,Menlo,monospace;white-space:pre;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0;background:#fff}
+th,td{border:1px solid #e5e1d8;padding:9px 10px;text-align:left;vertical-align:top}th{background:#f3f0e9}
+.tw{overflow-x:auto}
+.cards{display:grid;gap:16px;margin:16px 0}.pc{background:#fff;border:1px solid #e5e1d8;border-radius:16px;padding:18px}
+.pc h3{font-family:'Fraunces',serif;font-size:22px;margin:0 0 6px}
+.links a{display:inline-block;margin:6px 8px 0 0;padding:8px 14px;border-radius:999px;border:1px solid #1d1d1b;text-decoration:none;font-weight:600;font-size:14px}
+.links a.p{background:#1d1d1b;color:#fff}
+.phones{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 14px}
+.phone{flex:none;width:300px;height:600px;border:10px solid #1d1d1b;border-radius:34px;overflow:hidden;background:#fff}
+.phone iframe{width:390px;height:780px;border:0;transform:scale(.7436);transform-origin:0 0}
+.cap{font-size:13px;color:#6b675f;text-align:center;margin-top:6px}
+.note{background:#fff6dc;border-radius:10px;padding:12px 14px;font-size:15px}
+.motyw-box .motyw-pick{color:#1d1d1b;font-size:15px}.motyw-box select{font-size:15px;padding:6px 10px}
+ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
+@media(min-width:900px){.cards{grid-template-columns:1fr 1fr}}
+</style></head><body><div class="w"><p style="font-size:14px"><a href="../index.html">← przegląd propozycji</a></p><h1>Propozycja 3: „Wizytówka szkoły”</h1>
+<p class="lead">Darmowy motyw <b>Astra</b> z wtyczką <b>Spectra</b> (bloki od tych samych twórców). Układ wzorowany na stronie, którą szkoła wskazała jako przykład (<a href="https://szkolasww.com/">szkolasww.com</a>): menu z rozwijanymi podmenu, a strona główna przewijana sekcjami – od aktualności, przez kalendarz i zadania domowe, po galerię i informacje o szkole.</p>
+<div class="links"><a class="p" href="index.html">Podgląd strony głównej</a><a href="klasa-3.html">Klasa 3</a><a href="dla-rodzicow.html">Dla rodziców</a><a href="wpis.html">Wpis</a></div>
+<div class="phones"><div><div class="phone"><iframe src="index.html" title="Strona główna" loading="lazy"></iframe></div><div class="cap"><a href="index.html">Strona główna</a></div></div><div><div class="phone"><iframe src="klasa-3.html" title="Strona klasy" loading="lazy"></iframe></div><div class="cap"><a href="klasa-3.html">Strona klasy</a></div></div><div><div class="phone"><iframe src="dla-rodzicow.html" title="Dla rodziców" loading="lazy"></iframe></div><div class="cap"><a href="dla-rodzicow.html">Dla rodziców</a></div></div><div><div class="phone"><iframe src="wpis.html" title="Wpis" loading="lazy"></iframe></div><div class="cap"><a href="wpis.html">Wpis</a></div></div></div>
+
+<h2>Co przejęliśmy z przykładu</h2>
+<ul><li>Menu z 7 pozycji, w tym 3 rozwijane (Szkoła, Klasy, Dla rodziców), i wyróżniony przycisk „Kontakt”.</li>
+<li>Strona główna bez karuzeli: krótkie powitanie z dwoma przyciskami, pod nim rząd czterech skrótów „co nowego”.</li>
+<li>Kolejne sekcje, każda z linkiem „zobacz wszystkie”: Aktualności, Najbliższe wydarzenia, Zadania domowe z wyborem klasy, Z życia szkoły (galeria), O szkole z liczbami, sponsorzy.</li>
+<li>Rozbudowana stopka w kolumnach: kontakt z mapą, „Na skróty”, „Dla rodziców”.</li>
+<li>Okruszki („Strona główna / Klasy / Klasa 3”) na podstronach.</li></ul>
+<p>Nie kopiujemy wyglądu ani podstron przykładu. Strona klasy i lekcje działają tak jak w propozycjach 1 i 2.</p>
+
+<h2>Mapa strony</h2>
+<div class="tree">Strona główna (sekcje: aktualności · wydarzenia · zadania · galeria · o szkole)
+├── Szkoła ▾
+│   ├── O szkole i misja
+│   ├── Historia (15-lecie, 25-lecie)
+│   ├── Kadra pedagogiczna · Zarząd szkoły
+│   ├── Statut szkoły
+│   └── Wsparcie finansowe (sponsorzy)
+├── Zapisy  (kiedy, gdzie, dla kogo, 3 kroki, formularz)
+├── Kalendarz 2026/2027
+├── Klasy ▾
+│   ├── Przedszkole
+│   ├── Klasa 0
+│   ├── Klasa 1
+│   ├── Klasa 2A
+│   ├── Klasa 2B
+│   ├── Klasa 3
+│   ├── Klasa 4A
+│   ├── Klasa 4B
+│   ├── Klasa 5
+│   ├── Klasa 6
+│   ├── Klasa 7
+│   ├── Klasa 8
+│   └── LO 3
+├── Dla rodziców ▾
+│   ├── Lunch · Opłaty · Dokumenty · Regulaminy
+│   ├── Biblioteka · Konkursy
+│   └── Informacje dla klas 8–LO
+├── Aktualności  (wszystkie wpisy)
+├── Galeria  (albumy według roku szkolnego)
+└── [Kontakt] – przycisk w nagłówku, prowadzi do stopki</div>
+
+<h2>Menu</h2>
+<p><b>Na komputerze:</b> Szkoła ▾ · Zapisy · Kalendarz · Klasy ▾ · Dla rodziców ▾ · Aktualności · Galeria oraz czerwony przycisk „Kontakt”. Podmenu otwiera się po najechaniu myszką; podmenu „Klasy” ma 13 klas w trzech kolumnach.</p>
+<p><b>Na telefonie:</b> logo i przycisk „☰ Menu”. Menu otwiera się na cały ekran, a Szkoła, Klasy i Dla rodziców rozwijają się dotknięciem (klasy jako siatka przycisków). Na dole: „Zadzwoń” i „Zapisy”.</p>
+
+<h2>Strona główna – kolejność sekcji</h2>
+<ol><li><b>Powitanie:</b> miejscowość i „od 25 lat”, nazwa szkoły, jedno zdanie, przyciski „Zapisy i informacje” oraz „Zadania domowe”, zdjęcie.</li>
+<li><b>Cztery skróty:</b> najnowsze ogłoszenie, najbliższy termin, ostatnie zadania domowe, najnowszy album.</li>
+<li><b>Aktualności:</b> 4 karty ze zdjęciem, datą i kategorią.</li>
+<li><b>Najbliższe wydarzenia</b> (5 terminów, dni bez zajęć na szaro) obok <b>Zadań domowych</b> (data ostatniej lekcji + 13 przycisków klas).</li>
+<li><b>Z życia szkoły:</b> 4 najnowsze albumy zdjęć.</li>
+<li><b>O szkole:</b> dwa zdania i cztery liczby (25 lat, 100+ uczniów, 13 klas, soboty).</li>
+<li><b>Wspierają nas:</b> logotypy sponsorów.</li>
+<li><b>Stopka:</b> kontakt i mapa, na skróty, dla rodziców.</li></ol>
+
+<h2>Strona klasy</h2>
+<ul><li>Okruszki, nazwa klasy, rok szkolny, wychowawca i przewijany pasek do zmiany klasy.</li>
+<li><b>Ostatnia lekcja</b> w ramce: temat, „Zadanie domowe”, „Dla chętnych”, lunch. Niżej lista wcześniejszych lekcji.</li>
+<li>Na komputerze z boku: najbliższe wydarzenia i materiały klasy.</li>
+<li>Stały adres, np. <code>/klasa/klasa-3/</code>.</li></ul>
+
+<h2>Jak to zrobić w WordPressie</h2>
+<div class="tw"><table><tr><th>Element</th><th>Rozwiązanie</th></tr>
+<tr><td>Motyw</td><td>Astra (darmowy, najpopularniejszy motyw WordPressa). Konstruktor nagłówka i stopki w darmowej wersji: menu z podmenu, przycisk „Kontakt”, osobne menu na telefon, stopka w 4 kolumnach.</td></tr>
+<tr><td>Strona główna</td><td>Zwykła strona zbudowana z bloków Spectra: „Kontener” na każdą sekcję, „Siatka wpisów” (Post Grid) dla aktualności i galerii, „Przyciski”, „Licznik”/„Pole informacyjne” dla liczb.</td></tr>
+<tr><td>Najbliższe wydarzenia</td><td>Wtyczka <b>The Events Calendar</b> (darmowa): wydarzenia wpisuje się raz, a lista na stronie głównej i pełny kalendarz aktualizują się same. Prostsza wersja: zwykła lista edytowana ręcznie.</td></tr>
+<tr><td>Zadania domowe</td><td>Jak w propozycji 1: lekcja = wpis w kategorii klasy. Na stronie głównej 13 przycisków prowadzi do stron klas; datę ostatniej lekcji pokazuje blok „Pętla zapytania”.</td></tr>
+<tr><td>Galeria</td><td>Album = wpis w kategorii „Galeria” z wbudowanym blokiem „Galeria” WordPressa. Sekcja na stronie głównej to siatka 4 najnowszych wpisów z tej kategorii. Strona „Galeria” to archiwum tej kategorii.</td></tr>
+<tr><td>Okruszki</td><td>Wbudowane w Astrę (włącza się w ustawieniach motywu).</td></tr>
+<tr><td>Wtyczki</td><td>Spectra, The Events Calendar (opcjonalnie). Ewentualnie: Redirection, formularz kontaktowy.</td></tr></table></div>
+
+<h2>Zalety i ryzyka</h2>
+<ul><li><b>+</b> Najpełniejsza strona główna: nowy rodzic od razu widzi, czym jest szkoła, a obecny – co nowego.</li>
+<li><b>+</b> Układ, który szkoła sama wskazała jako przykład.</li>
+<li><b>+</b> Kalendarz jako tekst z listą najbliższych terminów, która aktualizuje się sama (z wtyczką wydarzeń).</li>
+<li><b>–</b> Najdłuższa strona główna na telefonie; do klasy jedno przewinięcie albo dwa dotknięcia w menu.</li>
+<li><b>–</b> Więcej do utrzymania: motyw i dwie wtyczki od zewnętrznych firm, a sekcje (galeria, wydarzenia, sponsorzy) trzeba zasilać treścią, żeby nie wyglądały na porzucone.</li></ul></div></body></html>
