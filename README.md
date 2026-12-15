@@ -12,6 +12,14 @@ Makiety (statyczne strony HTML) dwóch propozycji struktury i wyglądu nowej str
 
 Każda propozycja ma 4 przykładowe strony: główną, klasy (Klasa 3), „Dla rodziców” i pojedynczy wpis.
 
+## Polskie style
+
+Na górze każdego podglądu jest lista **„Styl”** z trzema wariantami wyglądu: **Wycinanka** (biało-czerwona),
+**Łowicz** (pasiaki) i **Plakat** (polska szkoła plakatu). Styl zmienia tylko kolory, kroje pisma i ozdoby,
+układ zostaje ten sam. Wybór jest zapamiętywany między stronami; można też podać go w linku, np.
+`propozycja-1/index.html?motyw=lowicz` (wartości: `wycinanka`, `lowicz`, `plakat`, pusta = podstawowy).
+Style są w katalogu [`motywy/`](motywy/).
+
 ## Jak oglądać
 
 - Lokalnie: pobierz repozytorium i otwórz `index.html` w przeglądarce.
