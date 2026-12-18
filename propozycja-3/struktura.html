@@ -36,13 +36,13 @@ ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
 <h2>Co przejęliśmy z przykładu</h2>
 <ul><li>Menu z 7 pozycji, w tym 3 rozwijane (Szkoła, Klasy, Dla rodziców), i wyróżniony przycisk „Kontakt”.</li>
 <li>Strona główna bez karuzeli: krótkie powitanie, pod nim rząd czterech skrótów „co nowego”.</li>
-<li>Kolejne sekcje, każda z linkiem „zobacz wszystkie”: Aktualności, Najbliższe wydarzenia, Zadania domowe z wyborem klasy, Z życia szkoły (galeria), O szkole z liczbami, sponsorzy.</li>
+<li>Kolejne sekcje, każda z linkiem „zobacz wszystkie”: Aktualności, Najbliższe wydarzenia, Z życia szkoły (galeria), O szkole z liczbami, sponsorzy.</li>
 <li>Rozbudowana stopka w kolumnach: kontakt z mapą, „Na skróty”, „Dla rodziców”.</li>
 <li>Okruszki („Strona główna / Klasy / Klasa 3”) na podstronach.</li></ul>
 <p>Nie kopiujemy wyglądu ani podstron przykładu. Strona klasy i lekcje działają tak jak w propozycjach 1 i 2.</p>
 
 <h2>Mapa strony</h2>
-<div class="tree">Strona główna (sekcje: aktualności · wydarzenia · zadania · galeria · o szkole)
+<div class="tree">Strona główna (sekcje: aktualności · wydarzenia · galeria · o szkole)
 ├── Szkoła ▾
 │   ├── O szkole i misja
 │   ├── Historia (15-lecie, 25-lecie)
@@ -81,7 +81,7 @@ ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
 <ol><li><b>Powitanie:</b> miejscowość i „od 25 lat”, nazwa szkoły, jedno zdanie i zdjęcie (bez dużych przycisków – Zapisy i Klasy są w menu).</li>
 <li><b>Cztery skróty:</b> najnowsze ogłoszenie, najbliższy termin, ostatnie zadania domowe, najnowszy album.</li>
 <li><b>Aktualności:</b> 4 karty ze zdjęciem, datą i kategorią.</li>
-<li><b>Najbliższe wydarzenia</b> (5 terminów, dni bez zajęć na szaro) obok <b>Zadań domowych</b> (data ostatniej lekcji + 13 przycisków klas).</li>
+<li><b>Najbliższe wydarzenia:</b> 4 terminy, dni bez zajęć na szaro.</li>
 <li><b>Z życia szkoły:</b> 4 najnowsze albumy zdjęć.</li>
 <li><b>O szkole:</b> dwa zdania i cztery liczby (25 lat, 100+ uczniów, 13 klas, soboty).</li>
 <li><b>Wspierają nas:</b> logotypy sponsorów.</li>
@@ -98,7 +98,7 @@ ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
 <tr><td>Motyw</td><td>Astra (darmowy, najpopularniejszy motyw WordPressa). Konstruktor nagłówka i stopki w darmowej wersji: menu z podmenu, przycisk „Kontakt”, osobne menu na telefon, stopka w 4 kolumnach.</td></tr>
 <tr><td>Strona główna</td><td>Zwykła strona zbudowana z bloków Spectra: „Kontener” na każdą sekcję, „Siatka wpisów” (Post Grid) dla aktualności i galerii, „Przyciski”, „Licznik”/„Pole informacyjne” dla liczb.</td></tr>
 <tr><td>Najbliższe wydarzenia</td><td>Wtyczka <b>The Events Calendar</b> (darmowa): wydarzenia wpisuje się raz, a lista na stronie głównej i pełny kalendarz aktualizują się same. Prostsza wersja: zwykła lista edytowana ręcznie.</td></tr>
-<tr><td>Zadania domowe</td><td>Jak w propozycji 1: lekcja = wpis w kategorii klasy. Na stronie głównej 13 przycisków prowadzi do stron klas; datę ostatniej lekcji pokazuje blok „Pętla zapytania”.</td></tr>
+<tr><td>Zadania domowe</td><td>Jak w propozycji 1: lekcja = wpis w kategorii klasy. Do strony klasy prowadzi menu „Klasy”; na stronie głównej jest tylko skrót z datą ostatniej lekcji (blok „Pętla zapytania”).</td></tr>
 <tr><td>Galeria</td><td>Album = wpis w kategorii „Galeria” z wbudowanym blokiem „Galeria” WordPressa. Sekcja na stronie głównej to siatka 4 najnowszych wpisów z tej kategorii. Strona „Galeria” to archiwum tej kategorii.</td></tr>
 <tr><td>Okruszki</td><td>Wbudowane w Astrę (włącza się w ustawieniach motywu).</td></tr>
 <tr><td>Wtyczki</td><td>Spectra, The Events Calendar (opcjonalnie). Ewentualnie: Redirection, formularz kontaktowy.</td></tr></table></div>
@@ -107,5 +107,5 @@ ul.ok li::marker{content:"✓  "}ul.ok li{margin:4px 0}
 <ul><li><b>+</b> Najpełniejsza strona główna: nowy rodzic od razu widzi, czym jest szkoła, a obecny – co nowego.</li>
 <li><b>+</b> Układ, który szkoła sama wskazała jako przykład.</li>
 <li><b>+</b> Kalendarz jako tekst z listą najbliższych terminów, która aktualizuje się sama (z wtyczką wydarzeń).</li>
-<li><b>–</b> Najdłuższa strona główna na telefonie; do klasy jedno przewinięcie albo dwa dotknięcia w menu.</li>
+<li><b>–</b> Najdłuższa strona główna na telefonie; do klasy dwa dotknięcia w menu („Menu” → „Klasy”).</li>
 <li><b>–</b> Więcej do utrzymania: motyw i dwie wtyczki od zewnętrznych firm, a sekcje (galeria, wydarzenia, sponsorzy) trzeba zasilać treścią, żeby nie wyglądały na porzucone.</li></ul></div></body></html>
